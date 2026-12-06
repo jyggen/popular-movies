@@ -1,5 +1,10 @@
 [
     {
+        "title": "Clayface",
+        "imdb_id": "tt34890576",
+        "poster_url": "https://wsrv.nl/?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2Fy8chUhe1H104AxPHr5IuD7Cfppu.jpg&w=500&h=750&fit=cover&output=jpg&q=90&filename=019db6c755ab7b20a5aafb2b54a1fd68"
+    },
+    {
         "title": "Club Kid",
         "imdb_id": "tt38058097",
         "poster_url": "https://wsrv.nl/?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2F3CdM37GtEDMAp7fGlRn9MCpFjn1.jpg&w=500&h=750&fit=cover&output=jpg&q=90&filename=01a027d45a8c7856b8547da63d491594"
@@ -38,11 +43,6 @@
         "title": "LA BOLA NEGRA",
         "imdb_id": "tt35511966",
         "poster_url": "https://wsrv.nl/?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FoNvDkdJ0Ykx4sOrcxsFtE6LoOS.jpg&w=500&h=750&fit=cover&output=jpg&q=90&filename=01a0600b17a77ef3954b98bcdd798aab"
-    },
-    {
-        "title": "Paper Tiger",
-        "imdb_id": "tt34385689",
-        "poster_url": "https://wsrv.nl/?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2Fp6oLmq5KmuWY6uRXBQBL2q30jia.jpg&w=500&h=750&fit=cover&output=jpg&q=90&filename=01a0cd2913fb7438aaa1ffeaa825b091"
     },
     {
         "title": "Wild Horse Nine",
