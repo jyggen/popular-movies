@@ -18,6 +18,8 @@ from _shared import (
 )
 
 _MAX_RESULTS = 6
+# TMDB ranks the right show near the top; raise if real matches start falling off.
+_MAX_SEARCH_PAGES = 2
 _search_api = Search(session=_session)
 _tv_api = TV(session=_session)
 
@@ -111,8 +113,6 @@ def _best_match(
 
 
 def _filter_by_recently_aired(series: Any) -> bool:
-    series = _tv_api.details(series["id"])
-
     if "last_episode_to_air" in series and series["last_episode_to_air"]:
         air_date = date.fromisoformat(series["last_episode_to_air"]["air_date"])
         diff = date.today() - air_date
@@ -157,12 +157,14 @@ def _find_series_by_title_year_season(
     for search_query in _get_title_variants(title):
         page = 1
 
-        while page == 1 or page <= int(_search_api.total_pages):
+        while page == 1 or page <= min(
+            int(_search_api.total_pages), _MAX_SEARCH_PAGES
+        ):
             results = _search_api.tv_shows(term=search_query, page=page)
             page += 1
 
             for option in results.results:
-                option = _tv_api.details(option["id"])
+                option = _tv_api.details(option["id"], append_to_response="credits")
                 match = _best_match(
                     option,
                     match,
