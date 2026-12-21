@@ -1,5 +1,10 @@
 [
     {
+        "title": "The Body",
+        "tvdb_id": 463695,
+        "poster_url": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg"
+    },
+    {
         "title": "The Lord of the Rings: The Rings of Power",
         "tvdb_id": 367506,
         "poster_url": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg"
@@ -18,11 +23,6 @@
         "title": "Only Murders in the Building",
         "tvdb_id": 399959,
         "poster_url": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg"
-    },
-    {
-        "title": "Percy Jackson and the Olympians",
-        "tvdb_id": 415151,
-        "poster_url": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg"
     },
     {
         "title": "Yellowjackets",
